@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-font="calibri" data-size="medium" data-animation="smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV — work history, education, and technical skills">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+
+    <title>CV — Portfolio</title>
+
+    <script>
+        (function() {
+            const root  = document.documentElement;
+            const attrs = { theme: 'data-theme', font: 'data-font', size: 'data-size', animation: 'data-animation' };
+            Object.entries(attrs).forEach(([key, attr]) => {
+                const val = localStorage.getItem(key);
+                if (val) root.setAttribute(attr, val);
+            });
+            if (localStorage.getItem('accessibility') === 'true') {
+                root.setAttribute('data-accessibility', 'true');
+                root.setAttribute('data-size', 'large');
+            }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/themes.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- ─── HEADER ─── -->
+        <header class="header">
+            <nav class="header__nav">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cv.html" class="active">CV</a>
+                <a href="blog.html">Blog</a>
+                <a href="projects.html">Projects</a>
+            </nav>
+
+            <div class="meatballs">
+                <button class="meatballs__btn" id="settings-toggle" aria-label="Open settings">⋯</button>
+            </div>
+        </header>
+
+        <!-- ─── SIDEBAR ─── -->
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <!-- ─── MAIN CONTENT ─── -->
+        <main class="main">
+
+            <section class="cv-section">
+                <h1 class="cv-name">Curriculum Vitae</h1>
+                <p class="cv-contact">
+                    Phone: +46 72 259 06 54 &nbsp;|&nbsp; Email: bohdan.workadderess@pm.me &nbsp;|&nbsp;
+                    <a href="https://www.linkedin.com/in/bohdan-yeroshyn">LinkedIn</a> &nbsp;|&nbsp;
+                    <a href="https://github.com/Marin-Nerin">GitHub</a> &nbsp;|&nbsp; Location: Sweden, Stockholm
+                </p>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">Summary</h2>
+                <p class="about-text">
+                    I have been drawn to cybersecurity for as long as I can remember – helping people around me deal with real threats before I even had a formal title for it. What drives me is the belief that security and privacy are not technical luxuries, but things that every person and organization deserves access to. A Software Engineering degree from Igor Sikorsky Kyiv Polytechnic Institute, with a heavy focus on security disciplines, gave me the academic foundation to match that conviction with practical skill. Currently working as Head of Cybersecurity and Hardware Operations at a B2C AI startup that processes personal data – where the stakes of getting security wrong are immediate and real. Alongside the technical work, I run an independent project dedicated to helping non-technical people understand and take control of their own data privacy.
+                </p>
+            </section>
+
+            <!-- ─── EXPERIENCE ─── -->
+            <section class="cv-section">
+                <h2 class="cv-section__title">Experience</h2>
+
+                <div class="cv-entry">
+                    <div class="cv-entry__header">
+                        <span class="cv-entry__role">Head of Cybersecurity & Hardware Operations</span>
+                        <span class="cv-entry__date">2025 – Present</span>
+                    </div>
+                    <span class="cv-entry__org">B2C AI Startup</span>
+                    <ul class="cv-entry__list">
+                        <li>Responsible for the full cybersecurity posture of a B2C AI product that processes personal data – including threat assessment, access control, and establishing security as a foundation, not an afterthought.</li>
+                        <li>Implemented secure IT infrastructure from the ground up: network configuration, secure system design, and hardware operations.</li>
+                        <li>Conduct regular security assessments and contribute to incident response planning, with a focus on building lasting security practices into the organization's culture.</li>
+                        <li>Sole owner of all server configuration and hardware infrastructure – from initial setup through ongoing maintenance.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry__header">
+                        <span class="cv-entry__role">Cybersecurity Educator & Advisor</span>
+                        <span class="cv-entry__date">2025 – Present</span>
+                    </div>
+                    <span class="cv-entry__org">Non-Commercial Project · Independent</span>
+                    <ul class="cv-entry__list">
+                        <li>Running an independent initiative focused on helping non-technical people understand their exposure to digital threats and take meaningful control of their data privacy.</li>
+                        <li>Takes the hard technical side of cybersecurity and makes it digestible – without watering it down.</li>
+                        <li>Developed practical frameworks for threat awareness, secure habits, and privacy tooling tailored to people with no prior security background.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry__header">
+                        <span class="cv-entry__role">IT Specialist / PC Builder</span>
+                        <span class="cv-entry__date">2016 – Present</span>
+                    </div>
+                    <span class="cv-entry__org">Independent · Freelance</span>
+                    <ul class="cv-entry__list">
+                        <li>Provided IT support and hardware services to 90+ clients over nearly a decade – diagnostics, repair, custom PC builds, and server configuration.</li>
+                        <li>Built and configured several servers, covering networking, OS setup, and ongoing maintenance.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry__header">
+                        <span class="cv-entry__role">Game Designer & Team Lead</span>
+                        <span class="cv-entry__date">2021 – 2022</span>
+                    </div>
+                    <span class="cv-entry__org">GolT · Non-Governmental Institution</span>
+                    <ul class="cv-entry__list">
+                        <li>Led a small game development team – task distribution, project coordination, and core mechanics design.</li>
+                        <li>Led and executed the migration of the game engine under a strict competition deadline, coordinating the team through the transition while keeping the project on track.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ─── EDUCATION ─── -->
+            <section class="cv-section">
+                <h2 class="cv-section__title">Education</h2>
+
+                <div class="cv-entry">
+                    <div class="cv-entry__header">
+                        <span class="cv-entry__role">B.Sc. Software Engineering</span>
+                        <span class="cv-entry__date">2021 – 2025</span>
+                    </div>
+                    <span class="cv-entry__org">National Technical University of Ukraine "Igor Sikorsky Kyiv Polytechnic Institute"</span>
+                    <ul class="cv-entry__list">
+                        <li>Bachelor's thesis: developed a mobile application with a full user data processing pipeline, secure data storage, and end-to-end encryption – graded 96/100.</li>
+                        <li>Relevant coursework: Information Security, Network Security, Software Security, Cryptography, Threat Management.</li>
+                        <li>Practical assignments: Penetration testing, DDoS testing, Identity & Access Management (IAM), Security Auditing, Ethical Hacking, Malware Analysis.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ─── SKILLS ─── -->
+            <section class="cv-section">
+                <h2 class="cv-section__title">Technical Skills</h2>
+                <div class="cv-skills">
+
+                    <div class="cv-skills__group">
+                        <h3 class="cv-skills__heading">Security & Privacy</h3>
+                        <ul class="cv-skills__list">
+                            <li>Threat Assessment & Modeling</li>
+                            <li>Vulnerability Assessment & Penetration Testing</li>
+                            <li>Security Auditing & Ethical Hacking</li>
+                            <li>Identity & Access Management (IAM)</li>
+                            <li>Data Privacy & Secure Data Handling</li>
+                            <li>Cryptography & End-to-End Encryption</li>
+                            <li>Firewalls & Intrusion Detection Systems (IDS/IPS)</li>
+                            <li>Log Monitoring & Analysis</li>
+                            <li>Malware Analysis</li>
+                            <li>DDoS Testing & Defense</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-skills__group">
+                        <h3 class="cv-skills__heading">Infrastructure</h3>
+                        <ul class="cv-skills__list">
+                            <li>Secure System Design</li>
+                            <li>Networking (configuration, troubleshooting, setup)</li>
+                            <li>Server Configuration & Maintenance</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-skills__group">
+                        <h3 class="cv-skills__heading">Tools & Platforms</h3>
+                        <ul class="cv-skills__list">
+                            <li>Elastic Stack (ELK) – log monitoring</li>
+                            <li>Wireshark – network traffic analysis</li>
+                            <li>OpenVAS – vulnerability scanning</li>
+                            <li>MITRE ATT&CK – threat analysis framework</li>
+                            <li>Linux – primary working environment</li>
+                            <li>Privacy infrastructure: VPN, encrypted mail, password management, secure sync</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- ─── SOFT SKILLS ─── -->
+            <section class="cv-section">
+                <h2 class="cv-section__title">Soft Skills</h2>
+                <ul class="cv-entry__list">
+                    <li>Critical thinking and independent research</li>
+                    <li>Communication and leadership</li>
+                    <li>Attention to detail</li>
+                    <li>Translating complex technical knowledge into language that non-technical people can act on</li>
+                </ul>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- ─── SETTINGS MODAL ─── -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+
+            <div class="modal__header">
+                <span class="modal__title">Settings</span>
+                <button class="modal__close" id="modal-close" aria-label="Close settings">✕</button>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Theme</span>
+                <div class="dropdown" id="dropdown-theme">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Light ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="light">Light</div>
+                        <div class="dropdown__item" data-value="dark">Dark</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Animation</span>
+                <div class="dropdown" id="dropdown-animation">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Smooth ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="smooth">Smooth</div>
+                        <div class="dropdown__item" data-value="reduced">Reduced</div>
+                        <div class="dropdown__item" data-value="none">None</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label muted">Language</span>
+                <div class="dropdown dropdown--locked" id="dropdown-language">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">EN 🔒</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected disabled" data-value="en">EN</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label muted">Role</span>
+                <div class="dropdown dropdown--locked" id="dropdown-role">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">General 🔒</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected disabled" data-value="general">General</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Font</span>
+                <div class="dropdown" id="dropdown-font">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Calibri ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="calibri">Calibri</div>
+                        <div class="dropdown__item" data-value="arial">Arial</div>
+                        <div class="dropdown__item" data-value="times-new-roman">Times New Roman</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Font Size</span>
+                <div class="dropdown" id="dropdown-size">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Medium ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item" data-value="small">Small</div>
+                        <div class="dropdown__item selected" data-value="medium">Medium</div>
+                        <div class="dropdown__item" data-value="large">Large</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Accessibility</span>
+                <label class="checkbox">
+                    <input type="checkbox" id="accessibility-toggle">
+                    Enable reader tools
+                </label>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../js/projects.js"></script>
+    <script src="../js/blog.js"></script>
+    <script src="../js/router.js"></script>
+    <script src="../js/settings.js"></script>
+    <script src="../js/sidebar.js"></script>
+    <script src="../js/tts.js"></script>
+</body>
+
+</html>

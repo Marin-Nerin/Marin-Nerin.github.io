@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-font="calibri" data-size="medium" data-animation="smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About me — who I am and what drives my work in security">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+
+    <title>About — Portfolio</title>
+
+    <script>
+        (function() {
+            const root  = document.documentElement;
+            const attrs = { theme: 'data-theme', font: 'data-font', size: 'data-size', animation: 'data-animation' };
+            Object.entries(attrs).forEach(([key, attr]) => {
+                const val = localStorage.getItem(key);
+                if (val) root.setAttribute(attr, val);
+            });
+            if (localStorage.getItem('accessibility') === 'true') {
+                root.setAttribute('data-accessibility', 'true');
+                root.setAttribute('data-size', 'large');
+            }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/themes.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- ─── HEADER ─── -->
+        <header class="header">
+            <nav class="header__nav">
+                <a href="../index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="cv.html">CV</a>
+                <a href="blog.html">Blog</a>
+                <a href="projects.html">Projects</a>
+            </nav>
+
+            <div class="meatballs">
+                <button class="meatballs__btn" id="settings-toggle" aria-label="Open settings">⋯</button>
+            </div>
+        </header>
+
+        <!-- ─── SIDEBAR ─── -->
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <!-- ─── MAIN CONTENT ─── -->
+        <main class="main">
+
+            <section class="cv-section">
+                <h1 class="cv-name">About Me</h1>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">Who am I?</h2>
+                <p class="about-text">
+                    I have been drawn to cybersecurity for as long as I can remember – helping people around me deal with real threats before I even had a formal title for it. What drives me is the belief that security and privacy are not technical luxuries, but things that every person and organization deserves access to.
+                </p>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">What I Do</h2>
+                <p class="about-text">
+                    Currently working as Head of Cybersecurity and Hardware Operations at a B2C AI startup that processes personal data – where the stakes of getting security wrong are immediate and real. I own the full security posture: threat assessment, access control, infrastructure, and incident response.
+                </p>
+                <p class="about-text">
+                    Alongside that, I run an independent project dedicated to helping non-technical people understand and take control of their own data privacy. Taking the hard technical side of cybersecurity and making it digestible – without watering it down – is something I find genuinely meaningful.
+                </p>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">Background</h2>
+                <p class="about-text">
+                    I hold a B.Sc. in Software Engineering from Igor Sikorsky Kyiv Polytechnic Institute, with a heavy focus on security disciplines – from cryptography and network security to penetration testing and malware analysis. Before that, nearly a decade of freelance IT work across 90+ clients gave me a ground-level understanding of how real systems fail and how people actually use technology.
+                </p>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">How I Think</h2>
+                <p class="about-text">
+                    Security is not a feature you bolt on at the end. It is a foundation. I tend to dig until I actually understand something, and I care about the small things – because in security, the small things are rarely small.
+                </p>
+                <p class="about-text">
+                    My goal is to contribute to a safer digital environment – for organizations that need it, and for people who deserve it.
+                </p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- ─── SETTINGS MODAL ─── -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+
+            <div class="modal__header">
+                <span class="modal__title">Settings</span>
+                <button class="modal__close" id="modal-close" aria-label="Close settings">✕</button>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Theme</span>
+                <div class="dropdown" id="dropdown-theme">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Light ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="light">Light</div>
+                        <div class="dropdown__item" data-value="dark">Dark</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Animation</span>
+                <div class="dropdown" id="dropdown-animation">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Smooth ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="smooth">Smooth</div>
+                        <div class="dropdown__item" data-value="reduced">Reduced</div>
+                        <div class="dropdown__item" data-value="none">None</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label muted">Language</span>
+                <div class="dropdown dropdown--locked" id="dropdown-language">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">EN 🔒</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected disabled" data-value="en">EN</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label muted">Role</span>
+                <div class="dropdown dropdown--locked" id="dropdown-role">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">General 🔒</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected disabled" data-value="general">General</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Font</span>
+                <div class="dropdown" id="dropdown-font">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Calibri ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="calibri">Calibri</div>
+                        <div class="dropdown__item" data-value="arial">Arial</div>
+                        <div class="dropdown__item" data-value="times-new-roman">Times New Roman</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Font Size</span>
+                <div class="dropdown" id="dropdown-size">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Medium ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item" data-value="small">Small</div>
+                        <div class="dropdown__item selected" data-value="medium">Medium</div>
+                        <div class="dropdown__item" data-value="large">Large</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Accessibility</span>
+                <label class="checkbox">
+                    <input type="checkbox" id="accessibility-toggle">
+                    Enable reader tools
+                </label>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../js/projects.js"></script>
+    <script src="../js/blog.js"></script>
+    <script src="../js/router.js"></script>
+    <script src="../js/settings.js"></script>
+    <script src="../js/sidebar.js"></script>
+    <script src="../js/tts.js"></script>
+</body>
+
+</html>

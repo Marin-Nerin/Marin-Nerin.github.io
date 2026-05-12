@@ -1,0 +1,91 @@
+/* ─── LIGHT THEME (default) ─── */
+:root {
+    --color-sidebar: #d6eaf8;
+    --color-header: #d6eaf8;
+    --color-background: #ffffff;
+    --color-text: #1a1a1a;
+    --color-text-muted: #555555;
+    --color-accent: #2e86c1;
+    --color-border: #b0cfe8;
+
+    --font-family: Calibri, sans-serif;
+    --font-size-base: 16px;
+
+    --sidebar-width: 220px;
+    --header-height: 56px;
+
+    --transition-speed: 0.5s;
+}
+
+/* ─── DARK THEME ─── */
+[data-theme="dark"] {
+    --color-sidebar: #1a2a3a;
+    --color-header: #1a2a3a;
+    --color-background: #121212;
+    --color-text: #e0e0e0;
+    --color-text-muted: #cccccc;
+    --color-accent: #4da6e8;
+    --color-border: #2c4a6e;
+}
+
+/* ─── FONT OPTIONS ─── */
+[data-font="arial"]           { --font-family: Arial, sans-serif; }
+[data-font="times-new-roman"] { --font-family: "Times New Roman", serif; }
+
+/* ─── FONT SIZE OPTIONS ─── */
+[data-size="small"]  { --font-size-base: 14px; }
+[data-size="medium"] { --font-size-base: 16px; }
+[data-size="large"]  { --font-size-base: 18px; }
+
+/* ─── ANIMATION MODES ─── */
+[data-animation="smooth"]  * { transition-duration: 0.5s !important; }
+[data-animation="reduced"] * { transition-duration: 0.25s !important; }
+[data-animation="none"]    * { transition: none !important; }
+
+/* ─── RESET ─── */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ─── BASE ─── */
+html {
+    font-size: var(--font-size-base);
+    font-family: var(--font-family);
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+/* ─── ACCESSIBILITY MODE ─── */
+[data-accessibility="true"] .header__nav {
+    flex: 1;
+    display: flex;
+}
+
+[data-accessibility="true"] .header__nav a {
+    flex: 1;
+    text-align: center;
+    padding: 0;
+    font-size: 1.2rem;
+    border-right: 1px solid var(--color-border);
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+[data-accessibility="true"] .header__nav a:first-child {
+    border-left: 1px solid var(--color-border);
+}
+
+[data-accessibility="true"] .sidebar-btn {
+    padding: 1rem;
+    font-size: 1.2rem;
+}

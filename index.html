@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-font="calibri" data-size="medium" data-animation="smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio and CV">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+
+    <title>Home — Portfolio</title>
+
+    <!-- Apply saved settings before render to avoid flash -->
+    <script>
+        (function() {
+            const root = document.documentElement;
+            const attrs = { theme: 'data-theme', font: 'data-font', size: 'data-size', animation: 'data-animation' };
+            Object.entries(attrs).forEach(([key, attr]) => {
+                const val = localStorage.getItem(key);
+                if (val) root.setAttribute(attr, val);
+            });
+            if (localStorage.getItem('accessibility') === 'true') {
+                root.setAttribute('data-accessibility', 'true');
+                root.setAttribute('data-size', 'large');
+            }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/themes.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- ─── HEADER ─── -->
+        <header class="header">
+            <nav class="header__nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="pages/about.html">About</a>
+                <a href="pages/cv.html">CV</a>
+                <a href="pages/blog.html">Blog</a>
+                <a href="pages/projects.html">Projects</a>
+            </nav>
+
+            <div class="meatballs">
+                <button class="meatballs__btn" id="settings-toggle" aria-label="Open settings">⋯</button>
+            </div>
+        </header>
+
+        <!-- ─── SIDEBAR ─── -->
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <!-- ─── MAIN CONTENT ─── -->
+        <main class="main">
+
+            <section class="cv-section">
+                <h1 class="cv-name">Bohdan Yeroshyn</h1>
+                <p class="home-role">Cybersecurity Specialist · Head of Cybersecurity & Hardware Operations</p>
+                <p class="home-status">⬤ Open to opportunities</p>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">Greetings!</h2>
+                <p class="about-text">
+                    Hi! This is my personal website. Here you will find information about me, my CV, my thoughts, and my projects.
+                </p>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">Explore</h2>
+                <div class="home-cards">
+                    <a href="pages/about.html" class="home-card">
+                        <span class="home-card__title">About</span>
+                        <span class="home-card__desc">Who I am, how I think, and what drives my work in security.</span>
+                    </a>
+                    <a href="pages/cv.html" class="home-card">
+                        <span class="home-card__title">CV</span>
+                        <span class="home-card__desc">Full work history, education, and technical skills.</span>
+                    </a>
+                    <a href="pages/projects.html" class="home-card">
+                        <span class="home-card__title">Projects</span>
+                        <span class="home-card__desc">Hands-on work — from security infrastructure to academic research.</span>
+                    </a>
+                    <a href="pages/blog.html" class="home-card">
+                        <span class="home-card__title">Blog</span>
+                        <span class="home-card__desc">Write-ups, breakdowns, and thoughts on security and privacy.</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="cv-section">
+                <h2 class="cv-section__title">Contact</h2>
+                <div class="home-contacts">
+                    <a href="mailto:bohdan.workadderess@pm.me " class="home-contact-item">
+                        <span class="home-contact-icon">✉</span>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/bohdan-yeroshyn" target="_blank" class="home-contact-item">
+                        <span class="home-contact-icon">in</span>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/Marin-Nerin" target="_blank" class="home-contact-item">
+                        <span class="home-contact-icon home-contact-icon--svg">
+                            <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                        </span>
+                        <span>GitHub</span>
+                    </a>
+                    <div class="home-contact-item home-contact-pgp" id="pgp-copy">
+                        <span class="home-contact-icon">⚿</span>
+                        <span id="pgp-label">Public Key</span>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- ─── SETTINGS MODAL ─── -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+
+            <div class="modal__header">
+                <span class="modal__title">Settings</span>
+                <button class="modal__close" id="modal-close" aria-label="Close settings">✕</button>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Theme</span>
+                <div class="dropdown" id="dropdown-theme">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Light ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="light">Light</div>
+                        <div class="dropdown__item" data-value="dark">Dark</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Animation</span>
+                <div class="dropdown" id="dropdown-animation">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Smooth ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="smooth">Smooth</div>
+                        <div class="dropdown__item" data-value="reduced">Reduced</div>
+                        <div class="dropdown__item" data-value="none">None</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label muted">Language</span>
+                <div class="dropdown dropdown--locked" id="dropdown-language">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">EN 🔒</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected disabled" data-value="en">EN</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label muted">Role</span>
+                <div class="dropdown dropdown--locked" id="dropdown-role">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">General 🔒</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected disabled" data-value="general">General</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Font</span>
+                <div class="dropdown" id="dropdown-font">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Calibri ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item selected" data-value="calibri">Calibri</div>
+                        <div class="dropdown__item" data-value="arial">Arial</div>
+                        <div class="dropdown__item" data-value="times-new-roman">Times New Roman</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Font Size</span>
+                <div class="dropdown" id="dropdown-size">
+                    <button class="btn dropdown__toggle" aria-haspopup="listbox">Medium ▾</button>
+                    <div class="dropdown__menu" role="listbox">
+                        <div class="dropdown__item" data-value="small">Small</div>
+                        <div class="dropdown__item selected" data-value="medium">Medium</div>
+                        <div class="dropdown__item" data-value="large">Large</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <span class="settings-row__label">Accessibility</span>
+                <label class="checkbox">
+                    <input type="checkbox" id="accessibility-toggle">
+                    Enable reader tools
+                </label>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/projects.js"></script>
+    <script src="js/blog.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/settings.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/tts.js"></script>
+
+    <script>
+        document.getElementById('pgp-copy')?.addEventListener('click', function() {
+            const key = `-----BEGIN PGP PUBLIC KEY BLOCK-----
+            
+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
+GEQSfQGa4/hmfiEp+IgOmRPamLP9
+=bS4O
+            
+-----END PGP PUBLIC KEY BLOCK-----`;
+            navigator.clipboard.writeText(key).then(function() {
+                const label = document.getElementById('pgp-label');
+                label.textContent = 'Copied!';
+                setTimeout(function() { label.textContent = 'Public Key'; }, 2000);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

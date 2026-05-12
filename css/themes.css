@@ -1,0 +1,26 @@
+/* ─── SCROLLBAR ─── */
+:root {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+}
+
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background-color: var(--color-border); border-radius: 3px; }
+
+/* ─── SELECTION ─── */
+::selection {
+    background-color: var(--color-accent);
+    color: #ffffff;
+}
+
+/* ─── FOCUS OUTLINE ─── */
+:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+/* ─── DARK THEME OVERRIDES ─── */
+[data-theme="dark"] .modal-overlay  { background-color: rgba(0, 0, 0, 0.6); }
+[data-theme="dark"] .dropdown__menu { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); }
+[data-theme="dark"] .modal          { box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5); }

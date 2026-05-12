@@ -1,0 +1,14 @@
+Identity and Access Management is not glamorous. It does not show up in CTF writeups. But it is the foundation of almost every serious security architecture — and the source of an uncomfortable number of real-world breaches.
+
+Least privilege. Every user, service, and system should have access to exactly what they need to do their job — nothing more. This sounds obvious. In practice, it is almost never implemented correctly because convenience always pushes back against restriction.
+
+Accounts that accumulate permissions over time and are never reviewed. Shared credentials across multiple people or services. Service accounts with admin-level access because it was easier to set up. No offboarding process — former employees retain access for weeks or months.
+
+Role-based access control with regular access reviews. MFA enforced everywhere, not just on sensitive systems. Service accounts scoped to exactly the permissions they need. A clear offboarding checklist that is actually followed.
+
+
+
+
+
+
+IAM is not a one-time setup. It is an ongoing process — and the organizations that treat it that way are the ones that avoid the breach that starts with a forgotten admin account.

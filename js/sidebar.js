@@ -124,7 +124,7 @@ function initDownloadButtons() {
 
 function downloadAsPDF() {
     const link    = document.createElement('a');
-    link.href     = '../assets/cv.pdf';
+    link.href     = '    Marin-Nerin.github.io/assets/cv.pdf';
     link.download = 'CV.pdf';
     link.click();
 }

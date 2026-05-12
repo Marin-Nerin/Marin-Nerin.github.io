@@ -2,25 +2,25 @@
 // To add a new post, add a new object to this array
 const BLOG_POSTS = [
     {
-        id:      'what-is-threat-modeling',
-        title:   'What Is Threat Modeling and Why It Matters',
-        date:    'May 2025',
+        id:      'Who would want your data',
+        title:   'Who would want your data',
+        date:    'May 2026',
         summary: 'Threat modeling is one of the most practical things you can do before writing a single line of code or deploying a single service. This post breaks down what it is and how to actually use it.',
-        file:    'threat-modeling.txt',
+        file:    '1.3_who_would_want_my_data.txt',
     },
     {
-        id:      'privacy-stack-self-hosted',
-        title:   'Building a Self-Hosted Privacy Stack',
-        date:    'April 2025',
+        id:      'What is Data Privacy',
+        title:   'What is Data Privacy',
+        date:    'May 2026',
         summary: 'A practical walkthrough of building a self-hosted privacy infrastructure — network-level blocking, VPN, encrypted mail, and more — without losing your mind in the process.',
-        file:    'threat-modeling.txt',
+        file:    '1.2_what_is_data_privacy.txt',
     },
     {
-        id:      'security-non-technical',
-        title:   'Explaining Security to Non-Technical People',
-        date:    'March 2025',
+        id:      'What is Cybersecurity',
+        title:   'What is Cybersecurity',
+        date:    'May 2026',
         summary: 'The hardest part of security is not the technical side. It is explaining why it matters to someone who has never had to think about it — without losing them in the first sentence.',
-        file:    'threat-modeling.txt',
+        file:    '1.1_what_is_cybersecurity.txt',
     },
 ];
 

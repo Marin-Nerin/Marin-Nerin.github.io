@@ -1,0 +1,45 @@
+What is Data Privacy and Why Does It Matter?
+
+Imagine this scenario. You walk into a supermarket, and an employee cheerfully hands you a basket and points you toward the aisle with your favorite products. Prices are higher than you remember, but there happens to be a sale on everything you need right now. Still more expensive than before, but if you don't buy now — it'll only get worse later. On your way to the checkout, you notice employees around you writing everything down: what you take off the shelves, what you're doing on your phone, how you're dressed, which aisles you walk through. But it's all for your convenience, right? You don't give it a second thought.
+
+On your way out, someone approaches you advertising a shoe store — specifically the one you were talking about with your spouse this morning. What a coincidence! Inside the shoe store, you spot a pair of children's boots for your daughter and stop to look. At that moment, glancing around, you see two people — an employee from the supermarket and an employee from this store — jointly recording everything about you and now about your child. The next day, your phone is flooded with ads for toys and children's services. The targeting is no longer just aimed at you — it's aimed at your entire family.
+
+If you're not paying for the service, you are the product. Every one of these companies stores information about you. Every one of them sells it to whoever is willing to buy. It's legal, and it's not fiction — this is exactly how most websites and apps operate right now. And what happens when that information leaks? Your entire life — and the lives of those close to you — becomes public without your knowledge and without your consent.
+
+Data Privacy is not about hiding something illegal. It's about who has the right to know about your life and what they can do with that knowledge. Here are four stories about people who paid the price when their information ended up in the wrong hands without their consent.
+
+Monsignor Jeffrey Burrill, 2021 — A career destroyed by app data
+Burrill was the top administrative official of the United States Conference of Catholic Bishops — effectively the highest non-elected official in the Catholic Church in the country. One morning, the Catholic outlet The Pillar published a report claiming he had regularly used Grindr and visited gay bars. Their source: "commercially available app data." No one hacked anything. Journalists simply purchased geolocation data on the open market and cross-referenced it with Burrill's known addresses — his office, home, vacation house, and apartment in his hometown. Burrill resigned before the story was even published.
+The journalistic ethics of this piece can be debated — and they are. But the point is that anyone could have bought this data. Not just journalists, but an employer, a former partner, a blackmailer. There are essentially no restrictions. The rule is simple: if data exists, it will eventually end up in the wrong hands.
+
+Ruth Johnson, 2014 — A widow stalked by a debt collector
+Ruth Johnson had buried her husband, who had been killed under unresolved circumstances, with a criminal investigation still ongoing. Shortly after, she began receiving calls from a man claiming to be a U.S. federal marshal threatening her with arrest. That same man then started showing up at her workplace, knocking on her door at three in the morning, standing on her porch. Ruth was terrified, and suspected the harassment was connected to her husband's murder.
+In reality, it was a debt collector with a documented history of harassment. Ruth had missed a car payment amid the chaos of everything happening in her life — an unpleasant situation, but far from criminal. The collector obtained her real-time geolocation by calling T-Mobile and impersonating a federal officer. T-Mobile didn't verify his identity and provided him with a convenient interface showing her location every minute of every day. No hacking. No sophisticated tools. Just a phone call and a carrier that didn't care. It cost an innocent woman her mental health.
+
+Kochava, 2022 — When data destroys anonymity
+The company Kochava collected precise geolocation data from hundreds of millions of mobile devices — accurate to within 10 meters — and sold it to any willing buyer. The FTC documented that this data could be used to identify specific individuals who had visited reproductive health clinics, addiction recovery centers, and domestic violence shelters, and then trace their route home. The buyers weren't only marketers. A woman who had fled to a shelter from an abusive partner, believing no one knew where she was, could be identified and tracked to her new location. For money. Legally.
+
+Melissa Hortman, 2025 — A lawmaker killed over a home address found on a data broker site
+Melissa Hortman was the Speaker of the Minnesota House of Representatives. A public figure, a known name, an open biography — but not a home address. Vance Boelter, a 57-year-old from rural Minnesota, decided to obtain that information, and it turned out to be far easier than anyone might expect. He visited several data broker websites, used their free trial periods, and found exactly what he was looking for. In his notebooks, FBI investigators would later find a list of 11 such sites with detailed notes: how long each free trial lasts and exactly how to retrieve home addresses.
+On June 14, 2025, shortly after 2 a.m., Boelter arrived at Hortman's home in a fake police vehicle, wearing a hyperrealistic silicone mask and tactical gear. He shot Melissa and her husband on the spot. Less than two hours earlier, the same man had shot State Senator John Hoffman and his wife Yvette in a neighboring city. In the abandoned vehicle, police found a list of nearly 70 names with home addresses — doctors, legislators, and activists from across multiple states.
+
+Examples like these could go on far longer than anyone would want them to. The core idea is this: data privacy is not paranoia, and it's not something only relevant to people with "something to hide." It is control over your own life — over who knows where you live, who you meet, where you go, and what you search for online. And while you're not thinking about it, someone else is already monetizing the answers to all of those questions.
+
+Why Is This Legal? The Third Party Doctrine
+To understand why the sale of personal data is possible at all, one sentence from a 1979 U.S. Supreme Court ruling is enough: "a person has no legitimate expectation of privacy in information he voluntarily turns over to third parties." This is known as the Third Party Doctrine, and it was born from the case Smith v. Maryland, in which police obtained a list of phone numbers dialed by a suspect from a telephone company — without a warrant. The Court ruled that if you share information with someone else, you accept the risk that it will go further. There is one problem with this, however: the logic of 1979, when only landline phones existed, does not translate well to the modern world.
+Every step you take online connects you to third parties that collect your data. The geolocation you "voluntarily" gave a weather app, the contacts you "willingly" handed to a messaging service, the cookies you "agreed" to accept. Everything that happens to that data afterward is legally outside your control.
+
+What about Europe and GDPR?
+GDPR is indeed the world's strictest data protection law, but it also contains grounds for the lawful processing of your data — one of which is "legitimate interest." This is the most flexible of the six available grounds, and the central problem is that a company decides for itself whether its interest is "legitimate" — and answers to itself. An Austrian user once filed a request with a data broker to find out where the company had obtained his data and to whom it had been sold. The response: the company "didn't know" where it had gotten the data — it simply knew he had moved and had been selling that information onward.
+
+The data broker industry is valued at over $350 billion, and that explains everything. Even in Europe, no matter how large the fines — they will never be enough to outweigh the profits. Which means the only real option for keeping your data out of general circulation is to start caring about it now.
+
+Sources:
+https://www.washingtonpost.com/religion/2021/07/20/bishop-misconduct-resign-burrill/
+https://time.com/6083323/bishop-pillar-grindr-data/
+https://www.vice.com/en/article/stalkers-debt-collectors-bounty-hunters-impersonate-cops-phone-location-data/
+https://www.androidheadlines.com/2019/08/t-mobile-hands-over-womans-location-data-to-a-stalker.html
+https://thehill.com/policy/technology/3619515-ftc-alleges-data-broker-exposes-users-to-violent-threats-by-selling-location-data/
+https://apnews.com/article/detroit-police-facial-recognition-lawsuit-cab0ae44c1671fc30617d301b21b2d13
+https://www.house.mn.gov/sessiondaily/Story/18843
+https://www.youtube.com/watch?v=iakgpq4p9yM&t=170s

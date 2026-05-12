@@ -1,0 +1,27 @@
+What is Cybersecurity and Why Does It Matter?
+
+The average person today spends no less time online than they do in the physical world, so let's compare these two deeply interconnected spaces. It has long been second nature for us to lock the doors of our homes and keep them locked at all times — except, of course, when we're actually walking through them. Is it convenient? Not always. But nobody seriously asks "is it even worth it?" because the answer is obvious. An unlocked door means everything you own becomes public property, and anyone who wishes you harm has full access to your life. The internet operates on exactly the same principle — the doors are just invisible, and most people don't even know theirs are wide open.
+
+Let's talk about what lies behind those open doors. Most people today keep their savings in online banking, and that money is always a target. But financial loss isn't even the worst thing that can happen. Online, you can lose not just money, but your identity itself — leading to reputational damage, or even crimes committed in your name that you'll be held accountable for. There's no shortage of examples, and here are just three of them.
+
+
+AT&T, 2024 — Tens of millions affected
+Criminals obtained customers' names, addresses, phone numbers, financial data, and SIM card information. What followed was a wave of SIM-swap attacks. An attacker calls your carrier, impersonates you, transfers your number to their own SIM card, and within minutes — through SMS verification — gains access to your bank, your messaging apps, and your social media accounts. The cause: inadequate data protection on the company's part and a complete lack of proper identity verification.
+The takeaway here is clear: SMS as a second authentication factor is not security — it's an expanded attack surface.
+
+Life360, 2021 — Family location data exposed
+Life360 is a family tracking app used by millions of parents to know where their children are at any given moment. The company was sharing users' geolocation data with advertising and analytics services, resulting in real-time data exposure. Who was where, when they left home, when they came back — all of it ended up in the open. The consequences: stalking, robbery, identity theft, and follow-on account attacks affecting over 442,000 people. And none of it was caused by hackers — it was caused by the company's negligent handling of user data. Life360 sold ALL of their data to a dozen data brokers, while collecting far more information than the app actually needed to function.
+The rule is simple: be responsible with your personal information, because the less data you hand over, the less there is to leak.
+
+23andMe, 2023 — DNA stolen from 6.9 million people through a password
+A criminal operating under the username Golem compromised 14,000 accounts — not through any sophisticated attack on the company's infrastructure, but through ordinary passwords that users had already used on other sites and that had previously been leaked online. Then came the worst part. Through the "DNA Relatives" feature, which automatically connects genetic relatives, those 14,000 compromised accounts pulled in the data of another 5.5 million people who had done absolutely nothing wrong. The Family Tree feature added another 1.4 million on top of that. Total: 6.9 million affected. What was stolen? Not just names and email addresses — also photos, birth years, locations, family surnames, ethnicity estimates, and DNA haplogroups. And unlike a password, none of that can ever be changed. The company filed for bankruptcy in March 2025, and it remains unclear what will happen to the genetic data of 15 million customers — and who will acquire it along with the company's assets.
+
+
+Examples like these could fill more pages than anyone has patience to read, and every single one of them involved real people with real consequences. The core idea is simple: cybersecurity is not something reserved for technical specialists — it is basic hygiene for your digital life. Your protection is built through habits and an understanding of threats, not through any single magic tool. Small steps in the right direction, and over time you close more and more doors whose existence you never even suspected.
+
+Links:
+https://about.att.com/story/2024/addressing-data-set-released-on-dark-web.html
+https://www.security.org/identity-theft/breach/att/
+https://themarkup.org/privacy/2021/12/06/the-popular-family-safety-app-life360-is-selling-precise-location-data-on-its-tens-of-millions-of-user
+https://blog.23andme.com/articles/addressing-data-security-concerns
+https://www.security.org/identity-theft/breach/23andme/

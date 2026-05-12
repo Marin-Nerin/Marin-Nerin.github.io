@@ -1,0 +1,19 @@
+"Who Would Even Want My Data?" — The Most Dangerous Phrase on the Internet
+
+"Who would even want my data?" is probably the single most common thing I hear when the topic of cybersecurity or data privacy comes up. And I understand where it comes from — I used to think the same way. It's simply human psychology. Our brains are poor at evaluating abstract, invisible, or poorly understood risks. If something has never happened to you personally, your brain tends to automatically conclude it never will. That logic is flawed on its own — but in the context of the global internet, "who would want my data" becomes the single most dangerous phrase you can utter online. The very question assumes there's a specific hoodie-wearing hacker out there losing sleep over your precious information. For particularly high-profile individuals, that may sometimes be true — but for the vast majority of people, it simply isn't. Not even close.
+
+You are not a target. You are a resource. Imagine a fisherman casting a net into the sea. He's not thinking about a specific fish — he casts the net and takes whatever it brings. That's roughly how most of the cyber threats affecting everyday internet users actually work. What's hunting you is not a person, not a robot, not an AI — it's an ordinary script.
+
+Credential stuffing is one of the most widespread attack methods out there. Here's how it works: an attacker takes millions of usernames and passwords from past data breaches, and through a botnet automatically runs them against hundreds of different websites simultaneously. No one chose you as a target. It's just that your email address and password from some long-forgotten website leaked a few years ago — and now an automated system is checking whether those same credentials will work on your bank, your email, or your Steam account.
+
+In 2020 alone, Akamai recorded 193 billion credential stuffing attempts. 193 billion in a single year. That's more than 6,000 attempts per second. Around the clock. Every day. These are not attacks on specific individuals — they are automated sweeps in which you are simply one of billions of rows in a table.
+
+The same applies to botnets — networks of infected devices controlled by malicious actors. They aren't looking for specific victims. They scan the internet for any vulnerable device, compromise it, and put it to use for their own purposes. Your router, your phone, or that old laptop sitting in the corner could right now be part of one of these networks — and you would never know.
+
+The scale of the threat is enormous, but defending against it is not rocket science. Automated attacks operate on the principle of least resistance — they look for the easiest targets and move on the moment they encounter any friction. A unique password on every site means credential stuffing is no longer your problem, even if one of your passwords has already leaked. Two-factor authentication means a stolen password alone gets an attacker nowhere. A router running the latest firmware means botnets will move on to an easier target.
+
+The question isn't "does anyone want my data?" The question is "are my doors locked tightly enough for an automated system to pass me by?" And the answer to that question comes down to a few specific habits — which we'll be covering throughout this course.
+
+Sources:
+https://nordstellar.com/blog/biggest-data-breaches/
+https://www.darkreading.com/cloud-security/credential-stuffing-reaches-193-billion-login-attempts-annually
